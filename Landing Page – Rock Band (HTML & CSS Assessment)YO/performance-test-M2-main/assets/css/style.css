@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0b0b0f;
+    color: #f5f5f5;
+    line-height: 1.5;
+}
+
+.Logo{                                                              
+width: 99px;
+display: flex;
+justify-content: space-between;
+}
+header{
+display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 50px;
+    padding: 0 30px;
+    color: white;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 10;
+    border-bottom: 1px solid rgb(223, 4, 4); 
+    background-color: black;
+}
+
+.titulo_logo{
+
+    display: flex;
+    justify-content: space-between;color: brown;
+
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    align-items: center;
+    font-size: 18px;
+}
+
+ul a {
+    color: var(--texto);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+ul a:hover {
+    color: var(--acento);
+}
+
+
+
+
+.hero{
+
+font-size: 0.8rem;
+letter-spacing: 5px;
+text-transform: uppercase;
+font-family: Arial, Helvetica, sans-serif;
+color: white;
+display: block;
+
+
+background-position:center;
+background-repeat: no-repeat;
+background-size: cover;
+height: 400px;
+width: 99.5%;
+}
+
+.hero_overlay{
+
+display: flex;
+justify-content: center;
+}
+
+
+img {
+    max-width: 100%;
+    display: block;
+    display: grid;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+
+}
+
+a {
+    text-decoration: none;
+    color:white;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+table {
+width: 100%;
+  border-collapse: collapse; /* Une los bordes de las celdas */
+}
+
+th, td {
+  border: 1px solid #d40000; /* Define el grosor y color del borde */
+  padding: 12px;           /* Espaciado interno */
+  text-align: left;       /* Alineación del texto */
+}
+
+th {
+  background-color: #9a0202; /* Color de fondo para encabezados */
+font-weight: bold;
+}
+section {
+    margin: 3rem 0;
+}
+
+h1, h2, h3 {
+    margin-bottom: 1rem;
+}
+
+footer{
+
+    text-align: center;
+    padding: 30px;
+    font-size: 0.9rem;
+    line-height: 2; 
+}
+
+
+/* Puedes usar esto si quieres centrar contenido */
+/* .container {
+    margin: 0 auto;
+} */
+
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    section {
+        margin: 2rem 0;
+    }
+
+    /* Hint clave */
+    /* piensa en:
+    - menús colapsables
+    - layouts en columna
+    - imágenes adaptativas
+    */
+}
